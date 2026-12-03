@@ -4,11 +4,11 @@
 
 ## 1. Thông tin
 
-- Họ và tên:
-- MSSV:
-- Lớp:
-- Repo bài nộp:
-- Commit được nộp:
+- Họ và tên: Vũ Quang Minh
+- MSSV: 2A202603727
+- Lớp: L3L4 Tracking
+- Repo bài nộp: https://github.com/minh240804/K5-L3L4-Track2-DAY19-VuQuangMinh-2A202603727-Lakehouse-AI-Data.git
+- Commit được nộp: 
 - Python, hệ điều hành và phiên bản dependency thực tế:
 
 ## 2. Tóm tắt cách làm
